@@ -2,7 +2,7 @@
 
 [intro]
 
-Build Instructions/Starting the Project
+## Build Instructions/Starting the Project
 
 ## Login Credentials
 ### Admin
