@@ -1,26 +1,26 @@
-# ### York and Co. Pharmacy Management System
+# York and Co. Pharmacy Management System
 
 [intro]
 
 Build Instructions/Starting the Project
 
-# Login Credentials
-## Admin
+## Login Credentials
+### Admin
 username:
 
 password:
 
-## Pharmacist
+### Pharmacist
 username:
 
 password:
 
-## Patient
+### Patient
 username:
 
 password:
 
-# Usage
+## Usage
 * Profiles:
 * Users:
 * User authentication:
