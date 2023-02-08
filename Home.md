@@ -27,7 +27,7 @@ username:
 password:
 ```
 ## Usage
-* Profiles: There are three main user profiles, owner, pharmacist and patient. Some actions are restricted to the profile the users are logged into.
+* **Profiles**: There are three main user profiles, owner, pharmacist and patient. Some actions are restricted to the profile the users are logged into.
 
 > Owner: has the maximum access, monitors the inventory and access the summary of sales. 
 
@@ -35,6 +35,6 @@ password:
 
 > Patients: Patients can log into their own profiles to keep track of their medications. They can also search the inventory for over-the-counter medication. They can view a list of all the purchases they've made this system. 
 
-* User Authentication: Users are able to enter certain credentials for them to be able to go past the login page. That is possible only when the username and password finds a match in the system database. Upon entering incorrect credentials, the application will output 'invalid username or password'.
-* Inventory: Pharmacists and owners can add, remove and search through the inventory. They can increase and decrease quantities of existing medication. Moreover, for instances when the pharmacy no longer carries a medication, they can also remove them by their type or name. 
-* Low-in-stock: If a medication's quantity is less than 3, they're considered low in stock and on searching for this medication, a notification is prompted about it being low in stock. 
+* **User Authentication**: Users are able to enter certain credentials for them to be able to go past the login page. That is possible only when the username and password finds a match in the system database. Upon entering incorrect credentials, the application will output 'invalid username or password'.
+* **Inventory**: Pharmacists and owners can add, remove and search through the inventory. They can increase and decrease quantities of existing medication. Moreover, for instances when the pharmacy no longer carries a medication, they can also remove them by their type or name. 
+* **Low-in-stock**: If a medication's quantity is less than 3, they're considered low in stock and on searching for this medication, a notification is prompted about it being low in stock. 
