@@ -17,14 +17,14 @@ password: 11111111
 
 ### Pharmacist
 ```
-username: 2222222222 
-password: 22222222
+username: 1234567890 
+password: 12345678
 ```
 
 ### Patient
 ```
-username:
-password:
+username: 1111122222
+password: 11111222
 ```
 ## Usage
 * **Profiles**: There are three main user profiles, owner, pharmacist and patient. Some actions are restricted to the profile the users are logged into.
