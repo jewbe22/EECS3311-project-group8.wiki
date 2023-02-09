@@ -26,6 +26,57 @@ password: 12345678
 username: 1111122222
 password: 11111222
 ```
+## Medication Inventory
+
+The stub database currently has 6 items that users can interact with in terms of adding, removing, increasing/decreasing their quantities:
+```
+Name: Advil
+Quantity: 10
+Price: 5.00
+Type: Cold
+Form: Liquid
+OTC: true
+```
+```
+Name: Tylenol
+Quantity: 5
+Price: 8.00
+Type: Fever
+Form: Tablet
+OTC: true
+```
+```
+Name: Advil
+Quantity: 10
+Price: 5.00
+Type: Cold
+Form: Tablet
+OTC: true
+```
+```
+Name: Tylenol
+Quantity: 5
+Price: 5.00
+Type: Cold
+Form: Liquid
+OTC: true
+```
+```
+Name: Pill1
+Quantity: 10
+Price: 5.00
+Type: Cold
+Form: Liquid
+OTC: false
+```
+```
+Name: Pill2
+Quantity: 10
+Price: 5.00
+Type: Fever
+Form: Tablet
+OTC: false
+```
 ## Usage
 * **Profiles**: There are three main user profiles, owner, pharmacist and patient. Some actions are restricted to the profile the users are logged into.
 
