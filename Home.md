@@ -21,14 +21,14 @@ username: 1234567890
 password: 12345678
 ```
 
-### Patient
+### (Fake) Patient
 ```
 username: 1111122222
 password: 11111222
 ```
 ## Medication Inventory
 
-The stub database currently has 6 items that users can interact with in terms of adding, removing, increasing/decreasing their quantities:
+The stub database currently has 6 items that users can interact with in terms of displaying, adding, removing, and increasing/decreasing their quantities:
 ```
 Name: Advil
 Quantity: 10
