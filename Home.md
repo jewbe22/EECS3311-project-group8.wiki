@@ -77,6 +77,12 @@ Type: Fever
 Form: Tablet
 OTC: false
 ```
+
+```
+The only valid values users can input for Merchandise form and Merchandise Type are as follows:
+Merchandise form: Liquid, Tablet
+Merchandise type: Cough, Cold, Fever, Sinus
+```
 ## Usage
 * **Profiles**: There are three main user profiles, owner, pharmacist and patient. Some actions are restricted to the profile the users are logged into.
 
