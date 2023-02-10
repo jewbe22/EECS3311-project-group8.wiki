@@ -89,3 +89,20 @@ OTC: false
 * **User Authentication**: Users are able to enter certain credentials for them to be able to go past the login page. That is possible only when the username and password finds a match in the system database. Upon entering incorrect credentials, the application will output 'invalid username or password'.
 * **Inventory**: Pharmacists and owners can add, remove and search through the inventory. They can increase and decrease quantities of existing medication. Moreover, for instances when the pharmacy no longer carries a medication, they can also remove them by their type or name. 
 * **Low-in-stock**: If a medication's quantity is less than 3, they're considered low in stock and on searching for this medication, a notification is prompted about it being low in stock. 
+## Display Screens
+On starting the application, all users have the login screen:
+
+![image](https://user-images.githubusercontent.com/108284512/217970161-40908bd5-6e17-41e2-8c16-bfec3c6de9cf.png)
+
+The follow-up screen differs based on the credentials put in:
+1. Owner or Pharmacist credentials: 
+
+![image](https://user-images.githubusercontent.com/108284512/217970570-85cb42a3-b4db-4a51-88e2-c555169bb630.png)
+
+Owner or pharmacist can search for medication based on their names or type. Additionally, they can modify details about the medication such as increasing/decreasing their names, type, form, quantity and price. They can also add or remove certain medications from the inventory list by clicking on Add or Remove. 
+
+2. 
+
+![image](https://user-images.githubusercontent.com/108284512/217970588-b28d29d0-8406-4425-964c-2ea91fa78b48.png)
+
+Patients have a more limited UI where they can only search for medication based on their names or type
