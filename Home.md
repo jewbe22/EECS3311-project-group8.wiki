@@ -3,11 +3,9 @@
 The pharmacy system is used to maintain information about a pharmacy’s inventory. It helps manage and keep track of various medications available at the pharmacy, including both prescription-based and over-the-counter medications. The system allows customers to have access to certain limited features of the inventory and their personal purchase history, so that important information is easily accessible to them.
 
 ## Build Instructions/Starting the Project
-1. Clone the repository 
 
-`git clone https://github.com/jewbe22/EECS3311-project-group8.git`
+To execute the program, ensure you have the latest version of Java. Download the Iteration1ExecutableDemo.jar file and run it from your system.
 
-2. Go to project directory and run pharmacyAppMain.java on your IDE
 ## Login Credentials
 ### Owner
 ```
@@ -103,12 +101,13 @@ On starting the application, all users have the login screen:
 The follow-up screen differs based on the credentials put in:
 1. **Owner or Pharmacist credentials**: 
 
-![image](https://user-images.githubusercontent.com/108284512/217970570-85cb42a3-b4db-4a51-88e2-c555169bb630.png)
+![image](https://user-images.githubusercontent.com/108284512/217989624-81918046-b11a-4ef3-bf28-662f471fdd93.png)
+
 
 Owner or pharmacist can search for medication based on their names or type. Additionally, they can modify details about the medication such as increasing/decreasing their names, type, form, quantity and price. They can also add or remove certain medications from the inventory list by clicking on Add or Remove. 
 
 2. **Patient**:
 
-![image](https://user-images.githubusercontent.com/108284512/217970588-b28d29d0-8406-4425-964c-2ea91fa78b48.png)
+![image](https://user-images.githubusercontent.com/108284512/217989655-0c1ba092-7d55-4139-9940-675a4833712e.png)
 
 Patients have a more limited UI where they can only search for OTC medication based on their names or type
