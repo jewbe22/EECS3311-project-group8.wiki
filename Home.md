@@ -105,4 +105,4 @@ Owner or pharmacist can search for medication based on their names or type. Addi
 
 ![image](https://user-images.githubusercontent.com/108284512/217970588-b28d29d0-8406-4425-964c-2ea91fa78b48.png)
 
-Patients have a more limited UI where they can only search for medication based on their names or type
+Patients have a more limited UI where they can only search for OTC medication based on their names or type
