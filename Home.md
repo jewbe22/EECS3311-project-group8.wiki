@@ -101,13 +101,13 @@ On starting the application, all users have the login screen:
 ![image](https://user-images.githubusercontent.com/108284512/217970161-40908bd5-6e17-41e2-8c16-bfec3c6de9cf.png)
 
 The follow-up screen differs based on the credentials put in:
-1. Owner or Pharmacist credentials: 
+1. **Owner or Pharmacist credentials**: 
 
 ![image](https://user-images.githubusercontent.com/108284512/217970570-85cb42a3-b4db-4a51-88e2-c555169bb630.png)
 
 Owner or pharmacist can search for medication based on their names or type. Additionally, they can modify details about the medication such as increasing/decreasing their names, type, form, quantity and price. They can also add or remove certain medications from the inventory list by clicking on Add or Remove. 
 
-2. 
+2. **Patient**:
 
 ![image](https://user-images.githubusercontent.com/108284512/217970588-b28d29d0-8406-4425-964c-2ea91fa78b48.png)
 
