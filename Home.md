@@ -87,6 +87,7 @@ Merchandise type: Cough, Cold, Fever, Sinus
 > Owner: has the maximum access, monitors the inventory and access the summary of sales. 
 
 > Pharmacist: Both pharmacist and owner can search medication by their characteristics such as name, type and quantity. They can modify inventory information such as quantity, records orders made by patients and view all of their profiles with their information, purchase histories and the need for refills for their prescription.
+**Pharmacists can add patients by setting the Username as the healthcard number and password as DateOfBirth in the format YYYYMMDD.** Checkers have been implemented to ensure the fields are integers.
 
 > Patients: Patients can log into their own profiles to keep track of their medications. They can also search the inventory for over-the-counter medication. They can view a list of all the purchases they've made this system. 
 
