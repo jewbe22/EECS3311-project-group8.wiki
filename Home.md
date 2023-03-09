@@ -7,7 +7,7 @@ The pharmacy system is used to maintain information about a pharmacy’s invento
 To execute the program, ensure you have the latest version of Java. Download the Iteration1ExecutableDemo.jar file and run it from your system.
 
 ## Login Credentials
-### Owner
+### Owner / Dev / QA Team
 ```
 username: 1111111111
 password: 11111111
