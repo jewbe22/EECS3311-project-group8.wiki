@@ -144,6 +144,8 @@ Patients have a more limited UI where they can only search for OTC medication ba
 
 A bug to be fixed:
 
--Patient health card number: Please enter a number < 1000
--Patient date of birth: Please enter a number < 1000
--Patient phone number: Please enter a number < 1000
+-Patient Healthcard# : Please enter a number < 1000
+
+-Patient Date of birth: Please enter a number < 1000
+
+-Patient Phone: Please enter a number < 1000
