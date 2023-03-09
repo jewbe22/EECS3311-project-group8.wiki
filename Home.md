@@ -5,6 +5,13 @@ The pharmacy system is used to maintain information about a pharmacy’s invento
 ## Build Instructions/Starting the Project
 
 To execute the program, ensure you have the latest version of Java. Download the Iteration1ExecutableDemo.jar file and run it from your system.
+**For our SQL Database to work, please ensure you have MySQL Workbench 8.0 CE installed. **
+
+Copy the content of SQLScript.txt into the query and click 'execute':
+
+<img width="620" alt="image" src="https://user-images.githubusercontent.com/108284512/223934659-bc6b6743-710c-4952-9689-a3a6c26f106f.png">
+
+The tables used in our project should all be loaded and ready to be run.
 
 ## Login Credentials
 ### Owner / Dev / QA Team
@@ -95,20 +102,40 @@ Merchandise type: Cough, Cold, Fever, Sinus
 * **Inventory**: Owners and pharmacists can add new medication, remove existing medication no longer carried and increase/decrease quantities of existing medication. Moreover, they can also search for any medication present in the inventory by their name or type. On the other hand, patients can only search for any OTC (over-the-counter) medication by their name or type.
 * **Low-in-stock**: If a medication's quantity is less than 3, they're considered low in stock and on decreasing quantities for this medication, a notification is prompted about it being low in stock as a reminder to the owner/pharmacist to re-order more. 
 ## Display Screens
-On starting the application, all users have the login screen:
+On starting the application, users are prompted to enter their sql password:
 
-![image](https://user-images.githubusercontent.com/108284512/217970161-40908bd5-6e17-41e2-8c16-bfec3c6de9cf.png)
+<img width="290" alt="image" src="https://user-images.githubusercontent.com/108284512/223931769-fa868a3a-4523-4798-aac9-0d842959dba0.png">
 
-The follow-up screen differs based on the credentials put in:
+After putting in their SQL password, the users are navigated to a generic screen, visible to all user profiles. It contains the list of Over-The-Counter Medications, that can be searched based off their Name and type. 
+
+<img width="698" alt="image" src="https://user-images.githubusercontent.com/108284512/223932312-d93d7c39-d093-4c92-b2c3-d9b38fb1fb13.png">
+
+
+Users can then login to their profiles as one of the following:
+
+
+<img width="447" alt="image" src="https://user-images.githubusercontent.com/108284512/223932692-f0adde00-a56b-4f06-b859-3e2edd937b23.png">
+
 1. **Owner or Pharmacist credentials**: 
 
-![image](https://user-images.githubusercontent.com/108284512/217989624-81918046-b11a-4ef3-bf28-662f471fdd93.png)
+<img width="699" alt="image" src="https://user-images.githubusercontent.com/108284512/223932919-30a60a9b-c211-4889-8512-2002e0eed6ea.png">
+
+Owner or pharmacist can search for medication, both OTC and Prescription, based on their names or type. Additionally, they can modify details about the medication such as increasing/decreasing their names, type, form, quantity and price. They can also add or remove certain medications from the inventory list by clicking on Add or Remove. 
+
+<img width="526" alt="image" src="https://user-images.githubusercontent.com/108284512/223933710-43ad9baf-aad8-4644-8d0b-7cbd33972572.png">
 
 
-Owner or pharmacist can search for medication based on their names or type. Additionally, they can modify details about the medication such as increasing/decreasing their names, type, form, quantity and price. They can also add or remove certain medications from the inventory list by clicking on Add or Remove. 
+They can add order for patients: 
+
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/108284512/223933619-b164a421-19ab-498e-96d8-290f3c8d4a2c.png">
+
+
+They can manage patient details:
+
+<img width="598" alt="image" src="https://user-images.githubusercontent.com/108284512/223933418-305ade5c-6f5d-4470-8806-f0659094447e.png">
 
 2. **Patient**:
 
-![image](https://user-images.githubusercontent.com/108284512/217989655-0c1ba092-7d55-4139-9940-675a4833712e.png)
+<img width="701" alt="image" src="https://user-images.githubusercontent.com/108284512/223933835-3ff20fb4-be52-4dbe-88f7-c1612a0dfd09.png">
 
 Patients have a more limited UI where they can only search for OTC medication based on their names or type
