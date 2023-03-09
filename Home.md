@@ -139,3 +139,11 @@ They can manage patient details:
 <img width="701" alt="image" src="https://user-images.githubusercontent.com/108284512/223933835-3ff20fb4-be52-4dbe-88f7-c1612a0dfd09.png">
 
 Patients have a more limited UI where they can only search for OTC medication based on their names or type
+
+## Notes
+
+A bug to be fixed:
+
+-Patient health card number: Please enter a number < 1000
+-Patient date of birth: Please enter a number < 1000
+-Patient phone number: Please enter a number < 1000
