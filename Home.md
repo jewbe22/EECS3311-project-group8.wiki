@@ -14,7 +14,7 @@ Copy the content of SQLScript.txt into the query and click 'execute':
 The tables used in our project should all be loaded and ready to be run.
 
 ## Login Credentials
-### Owner / Dev / QA Team
+### Owner / Dev / QA Team / TA
 ```
 username: 1111111111
 password: 11111111
