@@ -166,7 +166,9 @@ Patients will have more functionality in iteration 3.
 
 ## Notes
 
-Bugs to be fixed in Iteration 3:
+- (For the TAs): To run the Integration and Unit Tests without any exceptions, please change the password on EACH test file to your local SQL password.
+
+**Bugs to be fixed in Iteration 3:**
 
 -Patient Healthcard# : Please enter a number < 2147483647
 
