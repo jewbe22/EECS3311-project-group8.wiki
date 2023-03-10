@@ -120,7 +120,11 @@ Users can then login to their profiles as one of the following:
 
 <img width="699" alt="image" src="https://user-images.githubusercontent.com/108284512/223932919-30a60a9b-c211-4889-8512-2002e0eed6ea.png">
 
-Owner or pharmacist can search for medication, both OTC and Prescription, based on their names or type. Additionally, they can modify details about the medication such as changing their names, type, form, quantity and price. They can also add or remove certain medications from the inventory list by clicking on Add or Remove. 
+
+Owner or pharmacist can search for medication, both OTC and Prescription, based on their names or type. 
+They can add or remove certain medications from the inventory list by clicking on Add or Delete. 
+They can increase/ decrease medication quantities by clicking on Increase or Decrease buttons.
+Additionally, they can modify details about the medication such as changing their names, description and type. 
 
 <img width="526" alt="image" src="https://user-images.githubusercontent.com/108284512/223933710-43ad9baf-aad8-4644-8d0b-7cbd33972572.png">
 
