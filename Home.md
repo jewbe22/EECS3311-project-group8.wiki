@@ -122,8 +122,11 @@ Users can then login to their profiles as one of the following:
 
 
 Owner or pharmacist can search for medication, both OTC and Prescription, based on their names or type. 
+
 They can add or remove certain medications from the inventory list by clicking on Add or Delete. 
+
 They can increase/ decrease medication quantities by clicking on Increase or Decrease buttons.
+
 Additionally, they can modify details about the medication such as changing their names, description and type. 
 
 <img width="526" alt="image" src="https://user-images.githubusercontent.com/108284512/223933710-43ad9baf-aad8-4644-8d0b-7cbd33972572.png">
@@ -146,7 +149,9 @@ They can manage patient details:
 
 <img width="701" alt="image" src="https://user-images.githubusercontent.com/108284512/223933835-3ff20fb4-be52-4dbe-88f7-c1612a0dfd09.png">
 
-Patients have a more limited UI where they can only search for OTC medication based on their names or type
+Patients have a more limited UI where they can only search for OTC medication based on their names or type.
+
+Patients will have more functionality in iteration 3.
 
 ## Notes
 
