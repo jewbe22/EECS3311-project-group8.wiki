@@ -140,7 +140,7 @@ Additionally, they can modify details about the medication such as changing thei
 
 They can add order for patients: 
 
-_To add a new OTC order, please fill 'Prescribed Refills' with a 0. 
+To add a new OTC order, please fill 'Prescribed Refills' with a 0. 
 
 To add a new prescription order, please fill 'Qty Bought' with a 0. 
 
