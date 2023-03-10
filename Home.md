@@ -116,7 +116,12 @@ Users can then login to their profiles as one of the following:
 
 <img width="447" alt="image" src="https://user-images.githubusercontent.com/108284512/223932692-f0adde00-a56b-4f06-b859-3e2edd937b23.png">
 
-1. **Owner or Pharmacist credentials**: 
+1. Owner (only difference between Owner and Pharmacist screen below is the "See Report" button).
+
+
+![](https://cdn.discordapp.com/attachments/1062906689143189554/1083603134213009450/Screen_Shot_2023-03-09_at_11.11.51_PM.png)
+
+2. **Owner or Pharmacist credentials**: 
 
 <img width="699" alt="image" src="https://user-images.githubusercontent.com/108284512/223932919-30a60a9b-c211-4889-8512-2002e0eed6ea.png">
 
