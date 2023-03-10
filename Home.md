@@ -116,7 +116,7 @@ Users can then login to their profiles as one of the following:
 
 <img width="447" alt="image" src="https://user-images.githubusercontent.com/108284512/223932692-f0adde00-a56b-4f06-b859-3e2edd937b23.png">
 
-1. Owner 
+1. **Owner**:
 
 _Only the owners are able to view this report._
 
@@ -151,7 +151,7 @@ They can manage patient details:
 
 <img width="598" alt="image" src="https://user-images.githubusercontent.com/108284512/223933418-305ade5c-6f5d-4470-8806-f0659094447e.png">
 
-2. **Patient**:
+3. **Patient**:
 
 <img width="701" alt="image" src="https://user-images.githubusercontent.com/108284512/223933835-3ff20fb4-be52-4dbe-88f7-c1612a0dfd09.png">
 
@@ -161,7 +161,7 @@ Patients will have more functionality in iteration 3.
 
 ## Notes
 
-A bug to be fixed:
+Bugs to be fixed in Iteration 3:
 
 -Patient Healthcard# : Please enter a number < 2147483647
 
