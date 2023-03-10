@@ -116,9 +116,11 @@ Users can then login to their profiles as one of the following:
 
 <img width="447" alt="image" src="https://user-images.githubusercontent.com/108284512/223932692-f0adde00-a56b-4f06-b859-3e2edd937b23.png">
 
-1. Owner (only difference between Owner and Pharmacist screen below is the "See Report" button).
+1. Owner 
 
-**SANJIDA CAN YOU ADD HERE**
+_Only the owners are able to view this report._
+
+![image](https://user-images.githubusercontent.com/108284512/224222759-523b2687-ca91-4898-baf3-2d40148b3c04.png)
 
 2. **Pharmacist credentials**: 
 
