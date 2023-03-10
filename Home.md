@@ -148,8 +148,8 @@ Patients have a more limited UI where they can only search for OTC medication ba
 
 A bug to be fixed:
 
--Patient Healthcard# : Please enter a number < 1000000
+-Patient Healthcard# : Please enter a number < 2147483647
 
--Patient Date of Birth: Please enter a number < 1000000
+-Patient Date of Birth: Please enter a number < 2147483647
 
--Patient Phone#: Please enter a number < 1000000
+-Patient Phone#: Please enter a number < 2147483647
