@@ -140,7 +140,11 @@ Additionally, they can modify details about the medication such as changing thei
 
 They can add order for patients: 
 
-_To add a new OTC order, please fill 'Prescribed Refills' with a 0. To add a new prescription order, please fill 'Qty Bought' with a 0. For "Give refill for a prescription", 'Prescribed Refills' can be empty.
+_To add a new OTC order, please fill 'Prescribed Refills' with a 0. 
+
+To add a new prescription order, please fill 'Qty Bought' with a 0. 
+
+For "Give refill for a prescription", 'Prescribed Refills' can be empty.
 
 <img width="299" alt="image" src="https://user-images.githubusercontent.com/108284512/224189718-8a86ebc0-c476-4e8a-a7b9-9999e130a856.png">
 
@@ -169,4 +173,4 @@ Bugs to be fixed in Iteration 3:
 
 -Patient Phone#: Please enter a number < 2147483647
 
-- For Add order, allow quantity bought to happen at same time as adding prescription. But need to confirm quantity bought <= number of prescribed refills.
+-For Add order, allow quantity bought to happen at same time as adding prescription. But need to confirm quantity bought <= number of prescribed refills.
