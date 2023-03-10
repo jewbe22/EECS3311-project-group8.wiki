@@ -140,7 +140,7 @@ Additionally, they can modify details about the medication such as changing thei
 
 They can add order for patients: 
 
-_When a new order is added, make sure the 'Prescribed Refills' has 0 in it. For "Refill prescription", 'Prescribed Refills' can be empty._
+_When a new order is added, make sure the 'Prescribed Refills' has 0 in it. For "Give refill for a prescription", 'Prescribed Refills' can be empty._
 
 <img width="299" alt="image" src="https://user-images.githubusercontent.com/108284512/224189718-8a86ebc0-c476-4e8a-a7b9-9999e130a856.png">
 
