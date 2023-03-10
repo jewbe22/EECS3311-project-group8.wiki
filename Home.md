@@ -122,7 +122,7 @@ _Only the owners are able to view this report._
 
 ![image](https://user-images.githubusercontent.com/108284512/224222759-523b2687-ca91-4898-baf3-2d40148b3c04.png)
 
-2. **Pharmacist credentials**: 
+2. **Pharmacist**: 
 
 <img width="699" alt="image" src="https://user-images.githubusercontent.com/108284512/223932919-30a60a9b-c211-4889-8512-2002e0eed6ea.png">
 
