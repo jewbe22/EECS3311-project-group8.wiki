@@ -131,7 +131,7 @@ _When a new order is added, make sure the 'Prescribed Refills' has 0 in it. For 
 
 <img width="299" alt="image" src="https://user-images.githubusercontent.com/108284512/224189718-8a86ebc0-c476-4e8a-a7b9-9999e130a856.png">
 
-To view new orders, click 'Refresh'
+To view new medication quantity, click 'Refresh'
 
 
 They can manage patient details:
