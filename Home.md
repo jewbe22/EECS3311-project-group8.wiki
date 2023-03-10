@@ -106,7 +106,7 @@ On starting the application, users are prompted to enter their sql password:
 
 <img width="290" alt="image" src="https://user-images.githubusercontent.com/108284512/223931769-fa868a3a-4523-4798-aac9-0d842959dba0.png">
 
-After putting in their SQL password, the users are navigated to a generic screen, visible to all user profiles. It contains the list of Over-The-Counter Medications, that can be searched based off their Name and type. 
+After inputting their SQL password, the users are navigated to a generic screen, visible to all user profiles. It contains the list of Over-The-Counter Medications, that can be searched based off their Name and type. 
 
 <img width="698" alt="image" src="https://user-images.githubusercontent.com/108284512/223932312-d93d7c39-d093-4c92-b2c3-d9b38fb1fb13.png">
 
@@ -120,7 +120,7 @@ Users can then login to their profiles as one of the following:
 
 <img width="699" alt="image" src="https://user-images.githubusercontent.com/108284512/223932919-30a60a9b-c211-4889-8512-2002e0eed6ea.png">
 
-Owner or pharmacist can search for medication, both OTC and Prescription, based on their names or type. Additionally, they can modify details about the medication such as increasing/decreasing their names, type, form, quantity and price. They can also add or remove certain medications from the inventory list by clicking on Add or Remove. 
+Owner or pharmacist can search for medication, both OTC and Prescription, based on their names or type. Additionally, they can modify details about the medication such as changing their names, type, form, quantity and price. They can also add or remove certain medications from the inventory list by clicking on Add or Remove. 
 
 <img width="526" alt="image" src="https://user-images.githubusercontent.com/108284512/223933710-43ad9baf-aad8-4644-8d0b-7cbd33972572.png">
 
