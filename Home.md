@@ -7,7 +7,7 @@ The pharmacy system is used to maintain information about a pharmacy’s invento
 To execute the program, ensure you have the latest version of Java installed/downloaded. Download the Iteration2ExecutableDemo.jar file and run it from your system.
 **For our SQL Database to work, please ensure you have MySQL Workbench 8.0 CE installed. **
 
-Copy the content of SQLScript.txt into the query and click 'execute':
+Go to our repository's main page, click the "database" folder and open/download SQLScript.txt. Copy the content of SQLScript.txt into the query and click 'execute':
 
 <img width="620" alt="image" src="https://user-images.githubusercontent.com/108284512/223934659-bc6b6743-710c-4952-9689-a3a6c26f106f.png">
 
