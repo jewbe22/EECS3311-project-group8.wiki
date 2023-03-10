@@ -148,7 +148,8 @@ For "Give refill for a prescription", 'Prescribed Refills' can be empty.
 
 <img width="299" alt="image" src="https://user-images.githubusercontent.com/108284512/224189718-8a86ebc0-c476-4e8a-a7b9-9999e130a856.png">
 
-To view new medication quantity, click 'Refresh'
+Once an order or refills has been successfully added, to view new medication quantity, click 'Refresh'.
+Also, owner can see the new order by clicking the "See Report" button.
 
 
 They can manage patient details:
