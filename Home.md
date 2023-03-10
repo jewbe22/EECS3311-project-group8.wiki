@@ -4,7 +4,7 @@ The pharmacy system is used to maintain information about a pharmacy’s invento
 
 ## Build Instructions/Starting the Project
 
-To execute the program, ensure you have the latest version of Java. Download the Iteration1ExecutableDemo.jar file and run it from your system.
+To execute the program, ensure you have the latest version of Java. Download the Iteration2ExecutableDemo.jar file and run it from your system.
 **For our SQL Database to work, please ensure you have MySQL Workbench 8.0 CE installed. **
 
 Copy the content of SQLScript.txt into the query and click 'execute':
