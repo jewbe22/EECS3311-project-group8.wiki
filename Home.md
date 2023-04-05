@@ -138,7 +138,7 @@ Owner ad Pharmacist have similar functionalities, except "See Report" function. 
 
 _The following screen is Pharmacist's home screen._
 
-![patient](https://user-images.githubusercontent.com/119270375/230222923-262842c5-2457-4675-85c3-56929f11c4b5.JPG)
+![pharmacist](https://user-images.githubusercontent.com/119270375/230223063-241f2407-4b9c-4f6e-843e-a3c5845d4d58.JPG)
 
 
 Owner or pharmacist have the following functionalities for **inventory management**:
@@ -183,7 +183,7 @@ Owner or pharmacist have the following functionalities for **patients management
 
 _The following screen is Patient's home screen._
 
-<img width="701" alt="image" src="https://user-images.githubusercontent.com/108284512/223933835-3ff20fb4-be52-4dbe-88f7-c1612a0dfd09.png">
+![patient](https://user-images.githubusercontent.com/119270375/230223102-05ef7388-ad71-4004-a89e-a78cca0c3c50.JPG)>
 
 Patients have the following functionalities:
 
