@@ -136,28 +136,31 @@ _Only the owners are able to view this report._
 <img width="699" alt="image" src="https://user-images.githubusercontent.com/108284512/223932919-30a60a9b-c211-4889-8512-2002e0eed6ea.png">
 
 
-Owner or pharmacist can search for medication, both OTC and Prescription, based on their names or type. 
+Owner or pharmacist have the following functionalities for inventory management:
 
-They can add or remove certain medications from the inventory list by clicking on Add or Delete. 
+-Search for medication, both OTC and Prescription, based on their names or type. 
 
-They can increase/ decrease medication quantities by clicking on Increase or Decrease buttons.
+-Add or remove certain medications from the inventory list by clicking on "Add" or "Delete". 
 
-Additionally, they can modify details about the medication such as changing their names, description and type. 
+-Increase/ decrease medication quantities by clicking on "Increase" or "Decrease" buttons.
+
+-Modify details about the medication such as changing their names, description and type. 
 
 <img width="526" alt="image" src="https://user-images.githubusercontent.com/108284512/223933710-43ad9baf-aad8-4644-8d0b-7cbd33972572.png">
 
 
 They can add OTC order/ prescription forms/ refills order for patients: 
 
-To add a new OTC order, click "Add Order/Refill" button. In the next screen, fill out HealthCard#, Merchandise ID and quantity bought, then click "Add OTC Order" button. Quantity bought must be greater than 0.
+-To add a new OTC order, click "Add Order/Refill" button. In the next screen, fill out HealthCard#, Merchandise ID and quantity bought, then click "Add OTC Order" button. Quantity bought must be greater than 0.
 
-To add a new prescription form, click "Add Rx Form" button. In the next screen, fill out HealthCard#, Merchandise ID and Prescribed Refills, then click "Add prescription form". Prescribed refills must be greater than 0.
+-To add a new prescription form, click "Add Rx Form" button. In the next screen, fill out HealthCard#, Merchandise ID and Prescribed Refills, then click "Add prescription form". Prescribed refills must be greater than 0.
 
-To add a refills order, click "Add Order/Refill" button. In the next screen, fill out HealthCard#, Merchandise ID and quantity bought, then click "Give refill for a prescription" button. Quantity bought must be greater than 0.
+-To add a refills order, click "Add Order/Refill" button. In the next screen, fill out HealthCard#, Merchandise ID and quantity bought, then click "Give refill for a prescription" button. Quantity bought must be greater than 0.
 
 <img width="299" alt="image" src="https://user-images.githubusercontent.com/108284512/224189718-8a86ebc0-c476-4e8a-a7b9-9999e130a856.png">
 
 Once an order or refills has been successfully added, to view updated medication quantity, click 'Refresh'.
+
 Also, owner can see the new order by clicking the "See Report" button.
 
 
@@ -169,9 +172,17 @@ They can manage patient details:
 
 <img width="701" alt="image" src="https://user-images.githubusercontent.com/108284512/223933835-3ff20fb4-be52-4dbe-88f7-c1612a0dfd09.png">
 
-Patients can only search for OTC medication based on their names or type and sort OTC medication based on their name, available quantity and price.
+Patients have the following functionalities:
 
-Patients have 
+-Search for OTC medication based on their names or type
+
+-Sort OTC medication based on their name, available quantity and price
+
+-See their own purchase history for OTC and Rx medication with total spent amount
+
+-See the remaining prescription refills
+
+-See their own profile
 
 ## Notes
 
