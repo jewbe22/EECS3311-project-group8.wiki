@@ -101,11 +101,12 @@ Merchandise type: Cough, Cold, Fever, Sinus
 
 > Owner: has the maximum access, monitors the inventory and access the summary of sales. 
 
-> Pharmacist: Both pharmacist and owner can search medication by their characteristics such as name, type and quantity. They can modify inventory information such as quantity, records orders made by patients and view all of their profiles with their information, purchase histories and the need for refills for their prescription.
-**Pharmacists can add patients by setting the Username as the healthcard number and password as DateOfBirth in the format YYYYMMDD.** (Once a patient has been successfully added, a patient can log in with these credentials) Checkers have been implemented to ensure the fields are integers.
+> Pharmacist: Both pharmacist and owner can search medication by their name and type and sort medication by name, quantity and price. They can modify inventory quantity, description, name and price. They can records OTC orders/prescriptions/refills made by patients and view all of their profiles with their information, purchase histories and the remaining refills for their prescription.
+**Pharmacists can add patients by setting the Username as the healthcard number and password as DateOfBirth in the format YYYYMMDD by choosing the correct DOB from calendar.** (Once a patient has been successfully added, a patient can log in with these credentials) Checkers have been implemented to ensure the fields are integers.
 
-> Patients: Patients can log into their own profiles to keep track of their medications. They can also search the inventory for over-the-counter medication. They can view a list of all the purchases they've made this system. 
+> Patients: Patients can log into their own profiles to keep track of their medications. They can also search the inventory for Over-The-Counter medication by name and type. They can view a list of all the purchases they've made in this system. 
 
+* **Non profile users**: users who do not have profiles are considered Guests. They can search Over-The-Counter medication by their name and type and sort medication by name, quantity and price.
 * **User Authentication**: Users are able to enter certain credentials for them to be able to go past the login page. That is possible only when the username and password finds a match in the system database. Upon entering incorrect credentials, the application will output 'invalid username or password'.
 * **Inventory**: Owners and pharmacists can add new medication, remove existing medication no longer carried and increase/decrease quantities of existing medication. Moreover, they can also search for any medication present in the inventory by their name or type. On the other hand, patients can only search for any OTC (over-the-counter) medication by their name or type.
 * **Low-in-stock**: If a medication's quantity is less than 3, they're considered low in stock and on decreasing quantities for this medication, a notification is prompted about it being low in stock as a reminder to the owner/pharmacist to re-order more. 
@@ -140,7 +141,7 @@ _The following screen is Pharmacist's home screen._
 <img width="699" alt="image" src="https://user-images.githubusercontent.com/108284512/223932919-30a60a9b-c211-4889-8512-2002e0eed6ea.png">
 
 
-Owner or pharmacist have the following functionalities for inventory management:
+Owner or pharmacist have the following functionalities for **inventory management**:
 
 -Search for medication, both OTC and Prescription, based on their names or type. 
 
@@ -153,7 +154,7 @@ Owner or pharmacist have the following functionalities for inventory management:
 <img width="526" alt="image" src="https://user-images.githubusercontent.com/108284512/223933710-43ad9baf-aad8-4644-8d0b-7cbd33972572.png">
 
 
-Owner or pharmacist have the following functionalities for inventory management: 
+Owner or pharmacist have the following functionalities for **adding orders/prescriptions/refills**: 
 
 -Add a new OTC order: click "Add Order/Refill" button. In the next screen, fill out HealthCard#, Merchandise ID and quantity bought, then click "Add OTC Order" button. Quantity bought must be greater than 0.
 
