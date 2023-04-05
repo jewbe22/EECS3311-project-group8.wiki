@@ -35,52 +35,60 @@ password: 11111222
 
 The stub database currently has 6 items that users can interact with in terms of displaying, adding, removing, and increasing/decreasing their quantities:
 ```
-Name: Advil
+Name: ADVIL
 Quantity: 10
 Price: 5.00
-Type: Cold
-Form: Liquid
-OTC: true
+Type: COLD
+Form: LIQUID
+OTC: TRUE
 ```
 ```
-Name: Tylenol
+Name: TYLENOL
 Quantity: 5
 Price: 8.00
-Type: Fever
-Form: Tablet
-OTC: true
+Type: FEVER
+Form: TABLET
+OTC: TRUE
 ```
 ```
-Name: Advil
+Name: ADVIL
 Quantity: 10
 Price: 5.00
-Type: Cold
-Form: Tablet
-OTC: true
+Type: COLD
+Form: TABLET
+OTC: TRUE
 ```
 ```
-Name: Tylenol
+Name: TYLENOL
 Quantity: 5
 Price: 5.00
-Type: Cold
-Form: Liquid
-OTC: true
+Type: COLD
+Form: LIQUID
+OTC: TRUE
 ```
 ```
-Name: Pill1
+Name: PILL1
 Quantity: 10
 Price: 5.00
-Type: Cold
-Form: Liquid
-OTC: false
+Type: COLD
+Form: LIQUID
+OTC: FALSE
 ```
 ```
-Name: Pill2
+Name: PILL2
 Quantity: 10
 Price: 5.00
-Type: Fever
-Form: Tablet
-OTC: false
+Type: FEVER
+Form: TABLET
+OTC: FALSE
+```
+```
+Name: TEST (DO NOT TOUCH)
+Quantity: 10000
+Price: 10.00
+Type: COLD
+Form: LIQUID
+OTC: FALSE
 ```
 
 ```
