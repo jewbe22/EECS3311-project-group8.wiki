@@ -33,7 +33,7 @@ password: 19990101
 ```
 ## Medication Inventory
 
-The stub database currently has 6 items that users can interact with in terms of displaying, adding, removing, and increasing/decreasing their quantities:
+The stub database currently has 7 items that users can interact with in terms of displaying, adding, removing, and increasing/decreasing their quantities:
 ```
 Name: ADVIL
 Quantity: 10
