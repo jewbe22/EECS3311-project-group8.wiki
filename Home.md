@@ -135,7 +135,7 @@ Owner ad Pharmacist have similar functionalities, except "See Report" function. 
 
 2. **Pharmacist**: 
 
-_The following screen is Pharmacist's home screen. _
+_The following screen is Pharmacist's home screen._
 
 <img width="699" alt="image" src="https://user-images.githubusercontent.com/108284512/223932919-30a60a9b-c211-4889-8512-2002e0eed6ea.png">
 
@@ -174,6 +174,8 @@ They can manage patient details:
 
 3. **Patient**:
 
+_The following screen is Patient's home screen._
+
 <img width="701" alt="image" src="https://user-images.githubusercontent.com/108284512/223933835-3ff20fb4-be52-4dbe-88f7-c1612a0dfd09.png">
 
 Patients have the following functionalities:
@@ -188,7 +190,20 @@ Patients have the following functionalities:
 
 -See their own profile
 
+## Highlights on major changes in code
+
+**Refactoring tasks**
+
+-Reduce duplicate methods in Owner, Pharmacist and Patient classes.
+
+-Reduce size of large classes: 
+
+* Create a new class called SortInventory to handle display/sorting methods for Inventory class, which significantly reduces size of the Inventory class.
+
+* Break the large front-end DisplayInitialScreen class into smaller classes which contains methods responding to specific user's actions. This is to reduce size of the DisplayInitialScreen class and create better code organization.
+
+-Reduce length of a main method in DisplayDescription and DisplayReport classes, where the method handles all tasks. This is done by dividing the method into different methods that handle corresponding functionalitites.
+
 ## Notes
 
-- (For the TAs): To run the Integration and Unit Tests without any exceptions, please change the password on EACH test file to your local SQL password.
-
+-(For the TAs): To run the Integration and Unit Tests without any exceptions, please change the password on EACH test file to your local SQL password.
