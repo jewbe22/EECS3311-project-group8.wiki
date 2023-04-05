@@ -169,7 +169,13 @@ Once an order or refills has been successfully added, to view updated medication
 
 
 
-They can manage patient details:
+Owner or pharmacist have the following functionalities for **patients management**: 
+
+-Add new patient by inputting required information.
+
+-Search patients by FirstName, LastName, FullName.
+
+-Modify patient information by filling out Healthcard# and information to be updatted.
 
 <img width="598" alt="image" src="https://user-images.githubusercontent.com/108284512/223933418-305ade5c-6f5d-4470-8806-f0659094447e.png">
 
