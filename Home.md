@@ -190,7 +190,23 @@ Patients have the following functionalities:
 
 -See their own profile
 
-## Highlights on major changes in code
+## Highlights on major changes 
+
+**Major changes in iteration 3**
+
+-Converting health card numbers and phone numbers from integers to longs to allow for 10 digit long inputs.
+
+-Price shows 2-digit decimals.
+
+-Owner and pharmacist credentials to be 4 digits long to avoid potential overlap with patient 10-digits usernames.
+
+-JDatePicker calendar is added, instead of admins manually entering a patient’s birth date as YYYYMMDD format.
+
+-A restocking reminder pops up even when an order is made and causes the quantity of that medication to go below 3. 
+
+-Separated screens for adding prescription forms and adding refills. Prescriptions forms must be added first using a separate button/screen, and only after this form, refill orders for that medication can be made.
+
+-Organized exception handling to take care of all edge cases/inputs from user.
 
 **Refactoring tasks**
 
