@@ -130,7 +130,7 @@ Users can then login to their profiles as one of the following:
 
 _The following screen is Owner's home screen._
 
-![image](https://user-images.githubusercontent.com/108284512/224222759-523b2687-ca91-4898-baf3-2d40148b3c04.png)
+![owner](https://user-images.githubusercontent.com/119270375/230222857-e6d4a877-fbbd-4111-8ad9-1cdcfe269f68.JPG)
 
 Owner ad Pharmacist have similar functionalities, except "See Report" function. Only Owner can see sales report. By clicking the "See Report" button, Owner can see Revenue, Profit, list of orders made and sales history for each medication.
 
