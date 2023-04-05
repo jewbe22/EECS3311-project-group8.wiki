@@ -134,6 +134,9 @@ _The following screen is Owner's home screen._
 
 Owner ad Pharmacist have similar functionalities, except "See Report" function. Only Owner can see sales report. By clicking the "See Report" button, Owner can see Revenue, Profit, list of orders made and sales history for each medication.
 
+![salesReport](https://user-images.githubusercontent.com/119270375/230223371-e3206569-6f99-439b-b0bf-555c7441b991.JPG)
+
+
 2. **Pharmacist**: 
 
 _The following screen is Pharmacist's home screen._
@@ -162,7 +165,7 @@ Owner or pharmacist have the following functionalities for **adding orders/presc
 
 -Add a refills order: click "Add Order/Refill" button. In the next screen, fill out HealthCard#, Merchandise ID and quantity bought, then click "Give refill for a prescription" button. Quantity bought must be greater than 0.
 
-<img width="299" alt="image" src="https://user-images.githubusercontent.com/108284512/224189718-8a86ebc0-c476-4e8a-a7b9-9999e130a856.png">
+![addOrder](https://user-images.githubusercontent.com/119270375/230223344-77c40ec8-7718-41fd-a6bd-1fccade1864d.JPG)
 
 Once an order or refills has been successfully added, to view updated medication quantity, click 'Refresh'.
 
@@ -177,13 +180,13 @@ Owner or pharmacist have the following functionalities for **patients management
 
 -Modify patient information by filling out Healthcard# and information to be updatted.
 
-<img width="598" alt="image" src="https://user-images.githubusercontent.com/108284512/223933418-305ade5c-6f5d-4470-8806-f0659094447e.png">
+![addPatient](https://user-images.githubusercontent.com/119270375/230223303-340c2111-6e48-4256-a793-7f30351d903d.JPG)
 
 3. **Patient**:
 
 _The following screen is Patient's home screen._
 
-![patient](https://user-images.githubusercontent.com/119270375/230223102-05ef7388-ad71-4004-a89e-a78cca0c3c50.JPG)>
+![patient](https://user-images.githubusercontent.com/119270375/230223102-05ef7388-ad71-4004-a89e-a78cca0c3c50.JPG)
 
 Patients have the following functionalities:
 
