@@ -114,7 +114,8 @@ On starting the application, users are prompted to enter their sql password:
 
 <img width="290" alt="image" src="https://user-images.githubusercontent.com/108284512/223931769-fa868a3a-4523-4798-aac9-0d842959dba0.png">
 
-After inputting their SQL password, the users are navigated to a generic screen, visible to all user profiles. It contains the list of Over-The-Counter Medications, that can be searched based off their Name and type. 
+After inputting their SQL password, the users are navigated to a generic screen, visible to all user profiles and guests, who do not have user profiles. It contains the list of Over-The-Counter Medications. The list can be searched based off their Name and type and sorted based off their name, available quantity and price.
+Guests can use searching and sorting features on this screen without the need of creating a user profile.
 
 <img width="698" alt="image" src="https://user-images.githubusercontent.com/108284512/223932312-d93d7c39-d093-4c92-b2c3-d9b38fb1fb13.png">
 
@@ -168,9 +169,9 @@ They can manage patient details:
 
 <img width="701" alt="image" src="https://user-images.githubusercontent.com/108284512/223933835-3ff20fb4-be52-4dbe-88f7-c1612a0dfd09.png">
 
-Patients have a more limited UI where they can only search for OTC medication based on their names or type.
+Patients can only search for OTC medication based on their names or type and sort OTC medication based on their name, available quantity and price.
 
-Patients will have more functionality in iteration 3.
+Patients have 
 
 ## Notes
 
