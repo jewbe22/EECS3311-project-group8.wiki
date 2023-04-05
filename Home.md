@@ -165,7 +165,14 @@ Owner or pharmacist have the following functionalities for **adding orders/presc
 
 -Add a refills order: click "Add Order/Refill" button. In the next screen, fill out HealthCard#, Merchandise ID and quantity bought, then click "Give refill for a prescription" button. Quantity bought must be greater than 0.
 
+Screen for add orders/ refills as below:
+
 ![addOrder](https://user-images.githubusercontent.com/119270375/230223344-77c40ec8-7718-41fd-a6bd-1fccade1864d.JPG)
+
+Screen for add prescription forms as below:
+
+![image](https://user-images.githubusercontent.com/119270375/230223918-df6e0d4d-cf75-4f66-86dd-8689edc095c5.png)
+
 
 Once an order or refills has been successfully added, to view updated medication quantity, click 'Refresh'.
 
