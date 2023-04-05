@@ -22,14 +22,14 @@ password: 1111
 
 ### Pharmacist
 ```
-username: 1234567890 
-password: 12345678
+username: 1234 
+password: 1234
 ```
 
 ### (Fake) Patient
 ```
 username: 1111122222
-password: 11111222
+password: 19990101
 ```
 ## Medication Inventory
 
@@ -146,17 +146,17 @@ Additionally, they can modify details about the medication such as changing thei
 <img width="526" alt="image" src="https://user-images.githubusercontent.com/108284512/223933710-43ad9baf-aad8-4644-8d0b-7cbd33972572.png">
 
 
-They can add order for patients: 
+They can add OTC order/ prescription forms/ refills order for patients: 
 
-To add a new OTC order, please fill 'Prescribed Refills' with a 0. 
+To add a new OTC order, click "Add Order/Refill" button. In the next screen, fill out HealthCard#, Merchandise ID and quantity bought, then click "Add OTC Order" button. Quantity bought must be greater than 0.
 
-To add a new prescription order, please fill 'Qty Bought' with a 0. 
+To add a new prescription form, click "Add Rx Form" button. In the next screen, fill out HealthCard#, Merchandise ID and Prescribed Refills, then click "Add prescription form". Prescribed refills must be greater than 0.
 
-For "Give refill for a prescription", 'Prescribed Refills' can be empty.
+To add a refills order, click "Add Order/Refill" button. In the next screen, fill out HealthCard#, Merchandise ID and quantity bought, then click "Give refill for a prescription" button. Quantity bought must be greater than 0.
 
 <img width="299" alt="image" src="https://user-images.githubusercontent.com/108284512/224189718-8a86ebc0-c476-4e8a-a7b9-9999e130a856.png">
 
-Once an order or refills has been successfully added, to view new medication quantity, click 'Refresh'.
+Once an order or refills has been successfully added, to view updated medication quantity, click 'Refresh'.
 Also, owner can see the new order by clicking the "See Report" button.
 
 
