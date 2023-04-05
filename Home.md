@@ -16,8 +16,8 @@ The tables used in our project should all be loaded and ready to be run.
 ## Login Credentials
 ### Owner / Dev / QA Team / TA
 ```
-username: 1111111111
-password: 11111111
+username: 1111
+password: 1111
 ```
 
 ### Pharmacist
@@ -168,12 +168,3 @@ Patients will have more functionality in iteration 3.
 
 - (For the TAs): To run the Integration and Unit Tests without any exceptions, please change the password on EACH test file to your local SQL password.
 
-**Bugs to be fixed in Iteration 3:**
-
--Patient Healthcard# : Please enter a number < 2147483647
-
--Patient Date of Birth: Please enter a number < 2147483647
-
--Patient Phone#: Please enter a number < 2147483647
-
--For Add order, allow quantity bought to happen at same time as adding prescription. But need to confirm quantity bought <= number of prescribed refills.
