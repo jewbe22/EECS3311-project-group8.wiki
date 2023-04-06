@@ -149,7 +149,7 @@ Owner can see orders of each patient and total amount spent of that specific pat
 
 2. **Pharmacist**: 
 
-_The following screen is Pharmacist's home screen._
+_The following screen is Pharmacist's home screen. **All the features in this screen are identical to the Owner's screen, except those differences stated above**_
 
 ![pharmacist](https://user-images.githubusercontent.com/119270375/230223063-241f2407-4b9c-4f6e-843e-a3c5845d4d58.JPG)
 
