@@ -151,7 +151,7 @@ Owner or pharmacist have the following functionalities for **inventory managemen
 
 -Increase/ decrease medication quantities by clicking on "Increase" or "Decrease" buttons.
 
--Modify details about the medication such as changing their names, description and type. 
+-Modify details about the medication such as changing their names, description and price. 
 
 <img width="526" alt="image" src="https://user-images.githubusercontent.com/108284512/223933710-43ad9baf-aad8-4644-8d0b-7cbd33972572.png">
 
