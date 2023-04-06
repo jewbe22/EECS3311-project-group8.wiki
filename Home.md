@@ -99,12 +99,11 @@ Merchandise type: Cough, Cold, Fever, Sinus
 ## Usage
 * **Profiles**: There are three main user profiles, owner, pharmacist and patient. Some actions are restricted to the profile the users are logged into.
 
-> Owner: has the maximum access, monitors the inventory and access the summary of sales. 
+> Owner: has the maximum access because has access to the summary of sales ("See Report" button); can search medication by their name and type and sort medication by name, quantity and price; can modify inventory quantity, description, name and price, and can add or delete medications; can record OTC orders and refills for Rx medications made by patients; can add Rx forms into the system for patients; can view all patient profiles with their information, purchase histories and the remaining refills for their prescription forms; can add patients by setting the Username as the healthcard number and password as DateOfBirth in the format YYYYMMDD by choosing the correct DOB from calendar.**(Once a patient has been successfully added, a patient can log in with these credentials)** 
 
-> Pharmacist: Both pharmacist and owner can search medication by their name and type and sort medication by name, quantity and price. They can modify inventory quantity, description, name and price. They can records OTC orders/prescriptions/refills made by patients and view all of their profiles with their information, purchase histories and the remaining refills for their prescription.
-**Pharmacists can add patients by setting the Username as the healthcard number and password as DateOfBirth in the format YYYYMMDD by choosing the correct DOB from calendar.** (Once a patient has been successfully added, a patient can log in with these credentials) Checkers have been implemented to ensure the fields are integers.
+> Pharmacist: Same capabilities as Owner, minus access to the summary of sales ("See Report" button). Also does not have access to the "Total Spent" value for how much a patient has spent at the pharmacy in the "See Orders" button.
 
-> Patients: Patients can log into their own profiles to keep track of their medications. They can also search the inventory for Over-The-Counter medication by name and type. They can view a list of all the purchases they've made in this system. 
+> Patients: Patients can log into their own profiles to keep track of their medications. They can also search the inventory for Over-The-Counter medication by name and type. They can view a list of all the purchases they've made in this system and see the refills left for all their prescription forms. 
 
 * **Non profile users**: users who do not have profiles are considered Guests. They can search Over-The-Counter medication by their name and type and sort medication by name, quantity and price.
 * **User Authentication**: Users are able to enter certain credentials for them to be able to go past the login page. That is possible only when the username and password finds a match in the system database. Upon entering incorrect credentials, the application will output 'invalid username or password'.
