@@ -169,11 +169,11 @@ Owner or pharmacist have the following functionalities for **inventory managemen
 
 Owner or pharmacist have the following functionalities for **adding orders/prescriptions/refills**: 
 
--Add a new OTC order: click "Add Order/Refill" button. In the next screen, fill out HealthCard#, Merchandise ID and quantity bought, then click "Add OTC Order" button. Quantity bought must be greater than 0.
+-Add a new OTC order: click "Add Order/Refill" button. In the next screen, fill out HealthCard#, Merchandise ID and quantity bought, then click "Add OTC Order" button. Quantity bought must be greater than 0. Once add order is successful, please click "Refresh" to see the updated quantities in the inventory.
 
 -Add a new prescription form: click "Add Rx Form" button. In the next screen, fill out HealthCard#, Merchandise ID and Prescribed Refills, then click "Add prescription form". Prescribed refills must be greater than 0.
 
--Add a refills order: click "Add Order/Refill" button. In the next screen, fill out HealthCard#, Merchandise ID and quantity bought, then click "Give refill for a prescription" button. Quantity bought must be greater than 0 and Prescription Form with matching HealthCard# and Merchandise ID must already exist in the system (also must have enough refills).
+-Add a refills order: click "Add Order/Refill" button. In the next screen, fill out HealthCard#, Merchandise ID and quantity bought, then click "Give refill for a prescription" button. Quantity bought must be greater than 0 and Prescription Form with matching HealthCard# and Merchandise ID must already exist in the system (also must have enough refills). Once add refill is successful, please click "Refresh" to see the updated quantities in the inventory.
 
 Screen for add orders/ refills as below:
 
