@@ -1,6 +1,6 @@
 # York and Co. Pharmacy Management System
 
-The pharmacy system is used to maintain information about a pharmacy’s inventory. It helps manage and keep track of various medications available at the pharmacy, including both prescription-based and over-the-counter medications. The system allows customers to have access to certain limited features of the inventory and their personal purchase history, so that important information is easily accessible to them.
+The pharmacy system is used to maintain information about a pharmacy’s inventory. It helps manage and keep track of various medications available at the pharmacy, including both prescription-based (Rx) and over-the-counter (OTC) medications. The system allows customers to have access to certain limited features of the inventory and their personal purchase history, so that important information is easily accessible to them.
 
 ## Build Instructions/Starting the Project
 
