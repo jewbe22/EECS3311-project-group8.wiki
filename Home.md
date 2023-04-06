@@ -101,7 +101,7 @@ Merchandise type: Cough, Cold, Fever, Sinus
 
 > Owner: has the maximum access because has access to the summary of sales ("See Report" button); can search medication by their name and type and sort medication by name, quantity and price; can modify inventory quantity, description, name and price, and can add or delete medications; can record OTC orders and refills for Rx medications made by patients; can add Rx forms into the system for patients; can view all patient profiles with their information, purchase histories and the remaining refills for their prescription forms; can add patients by setting the Username as the healthcard number and password as DateOfBirth in the format YYYYMMDD by choosing the correct DOB from calendar.**(Once a patient has been successfully added, a patient can log in with these credentials)** 
 
-> Pharmacist: Same capabilities as Owner, minus access to the summary of sales ("See Report" button). Also does not have access to the "Total Spent" value for how much a patient has spent at the pharmacy in the "See Orders" button.
+> Pharmacist: Same capabilities as Owner (see list above), minus access to the summary of sales ("See Report" button). Also does not have access to the "Total Spent" value for how much a patient has spent at the pharmacy in the "See Orders" button.
 
 > Patients: Patients can log into their own profiles to keep track of their medications. They can also search the inventory for Over-The-Counter medication by name and type. They can view a list of all the purchases they've made in this system and see the refills left for all their prescription forms. 
 
