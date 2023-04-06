@@ -239,4 +239,4 @@ Patients have the following functionalities:
 
 ## Notes
 
--(For the TAs): To run the Integration and Unit Tests without any exceptions, please change the password on EACH test file to your local SQL password.
+-(For the TAs): To run the Integration and Unit Tests without any exceptions, please change the password on EACH test file to your local SQL password. Also, please do not touch the "Test (DO NOT TOUCH)" medication with ID 7 as four of our integration tests (for the addRefill method tests in ListOfOrdersTest.java class) rely on this medication and its prescription form in their initial state.
