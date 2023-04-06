@@ -110,7 +110,7 @@ Merchandise type: Cough, Cold, Fever, Sinus
 * **Inventory**: Owners and pharmacists can add new medication, remove existing medication no longer carried and increase/decrease quantities of existing medication. Moreover, they can also search for any medication present in the inventory by their name or type. On the other hand, patients can only search for any OTC (over-the-counter) medication by their name or type.
 * **Low-in-stock**: If a medication's quantity is less than or equal to 3, they're considered low in stock and on decreasing quantities for this medication, a notification is prompted about it being low in stock as a reminder to the owner/pharmacist to re-order more. The same notification is prompted upon adding an OTC or Rx order/refill to the system.
 ## Display Screens
-On starting the application, users are prompted to enter their sql password:
+On starting the application, users are prompted to enter their sql password (We have added this so our QA team, our TAs and the professor do not need to modify the code in order to run the app and can instead simply run the jar file we provided):
 
 <img width="290" alt="image" src="https://user-images.githubusercontent.com/108284512/223931769-fa868a3a-4523-4798-aac9-0d842959dba0.png">
 
