@@ -97,7 +97,7 @@ Merchandise form: Liquid, Tablet
 Merchandise type: Cough, Cold, Fever, Sinus
 ```
 ## Usage
-* **Profiles**: There are three main user profiles, owner, pharmacist and patient. Some actions are restricted to the profile the users are logged into.
+* **Profiles**: There are three main user profiles, owner, pharmacist and patient. Some actions are restricted to the profile the users are logged into. (Note for TAs: In order to see and experience all features, please login as an Owner as well as a Patient)
 
 > Owner: has the maximum access because has access to the summary of sales ("See Report" button); can search medication by their name and type and sort medication by name, quantity and price; can modify inventory quantity, description, name and price, and can add or delete medications; can record OTC orders and refills for Rx medications made by patients; can add Rx forms into the system for patients; can view all patient profiles with their information, purchase histories and the remaining refills for their prescription forms; can add patients by setting the Username as the healthcard number and password as DateOfBirth in the format YYYYMMDD by choosing the correct DOB from calendar.**(Once a patient has been successfully added, a patient can log in with these credentials)** 
 
