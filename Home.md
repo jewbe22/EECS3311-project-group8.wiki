@@ -115,7 +115,7 @@ On starting the application, users are prompted to enter their sql password (We 
 <img width="290" alt="image" src="https://user-images.githubusercontent.com/108284512/223931769-fa868a3a-4523-4798-aac9-0d842959dba0.png">
 
 After inputting their SQL password, the users are navigated to a generic screen, visible to all user profiles and guests, who do not have user profiles. It contains the list of Over-The-Counter Medications. The list can be searched based off their Name and type and sorted based off their name, available quantity and price.
-Guests can use searching and sorting features on this screen without the need of creating a user profile.
+Guests can use searching and sorting features on this screen without the need of creating a user profile. To sort, please click on the "Name" header to sort alphabetically, "Qty" header to sort by quantity and the "Price" header to sort by price.
 
 ![image](https://user-images.githubusercontent.com/119270375/230223711-a89bf1ec-353e-44bd-9abd-c83a811109f3.png)
 
