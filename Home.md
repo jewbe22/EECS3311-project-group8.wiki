@@ -162,7 +162,7 @@ Owner or pharmacist have the following functionalities for **adding orders/presc
 
 -Add a new prescription form: click "Add Rx Form" button. In the next screen, fill out HealthCard#, Merchandise ID and Prescribed Refills, then click "Add prescription form". Prescribed refills must be greater than 0.
 
--Add a refills order: click "Add Order/Refill" button. In the next screen, fill out HealthCard#, Merchandise ID and quantity bought, then click "Give refill for a prescription" button. Quantity bought must be greater than 0.
+-Add a refills order: click "Add Order/Refill" button. In the next screen, fill out HealthCard#, Merchandise ID and quantity bought, then click "Give refill for a prescription" button. Quantity bought must be greater than 0 and Prescription Form with matching HealthCard# and Merchandise ID must already exist in the system (also must have enough refills).
 
 Screen for add orders/ refills as below:
 
