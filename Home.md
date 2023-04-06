@@ -141,6 +141,11 @@ Owner ad Pharmacist have similar functionalities, except "See Report" function. 
 
 ![salesReport](https://user-images.githubusercontent.com/119270375/230223371-e3206569-6f99-439b-b0bf-555c7441b991.JPG)
 
+Owner can see orders of each patient and total amount spent of that specific patient by clicking "See Orders". Below is a "See Orders" screen for patient with HealthCard# 1111122222 from Owner login. Pharmacists do not have "Total spent" shown.
+
+![image](https://user-images.githubusercontent.com/119270375/230270740-bc863952-e894-405a-a3dc-94ec2e3349ca.png)
+
+
 
 2. **Pharmacist**: 
 
